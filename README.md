@@ -58,7 +58,7 @@ Hello! I'm Anthony, a 3rd-year BS Information Technology student and aspiring Fu
 | Project | Description | Tech |
 | :-- | :-- | :-- |
 | **[Pokédex: Generation I](https://pokedex.runasp.net/)** | Retro-styled Pokédex web app with full CRUD, type and legendary filters, base stats, evolution info, and a head-to-head Compare Mode. | C#, ASP.NET Core, HTML, CSS, JavaScript |
-| **Community Information System: Makati Home Ville** | Group BSIT capstone project: a web-based system for a residential community, featuring SMS emergency alert broadcasting and facility reservation with conflict detection. | Php, Laravel, Blade, CSS, JavaScript|
+| **Community Information System: Makati Home Ville** | Group BSIT capstone project: a web-based system for a residential community, featuring SMS emergency alert broadcasting and facility reservation with conflict detection. | PHP, Laravel, Blade, CSS, JavaScript |
 
 [View all repositories](https://github.com/AnthonyBaldoza?tab=repositories)
 
@@ -66,14 +66,10 @@ Hello! I'm Anthony, a 3rd-year BS Information Technology student and aspiring Fu
 
 ## GitHub Stats
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=AnthonyBaldoza&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnthonyBaldoza&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
-<img src="https://streak-stats.demolab.com?user=AnthonyBaldoza&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-</div>
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AnthonyBaldoza&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnthonyBaldoza&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</p>
 
 ---
 
