@@ -57,8 +57,8 @@ Hello! I'm Anthony, a 3rd-year BS Information Technology student and aspiring Fu
 
 | Project | Description | Tech |
 | :-- | :-- | :-- |
-| **AuringPH E-Commerce** | Full e-commerce web application with product catalog, cart, and checkout flow. | HTML, CSS, JavaScript |
-| **Swiss-System Chess Tournament Manager** | Tournament management tool for pairings, standings, and results, used by a local chess club. | Add your stack here |
+| **[Pokédex: Generation I](https://pokedex.runasp.net/)** | Retro-styled Pokédex web app with full CRUD, type and legendary filters, base stats, evolution info, and a head-to-head Compare Mode. | C#, ASP.NET Core, HTML, CSS, JavaScript |
+| **Community Information System: Makati Home Ville** | Group BSIT capstone project: a web-based system for a residential community, featuring SMS emergency alert broadcasting and facility reservation with conflict detection. | Php, Laravel, Blade, CSS, JavaScript|
 
 [View all repositories](https://github.com/AnthonyBaldoza?tab=repositories)
 
