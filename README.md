@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=140&section=header" alt="header" width="100%"/>
-
+<img src="banner.gif" alt="Banner" width="468"/>
 # ANTHONY BALDOZA
 
 **Full Stack Developer**
