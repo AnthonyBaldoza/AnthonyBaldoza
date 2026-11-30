@@ -1,6 +1,7 @@
 <div align="center">
 
 <img src="banner.gif" alt="Banner" width="468"/>
+
 # ANTHONY BALDOZA
 
 **Full Stack Developer**
