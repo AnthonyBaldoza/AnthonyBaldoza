@@ -1,88 +1,52 @@
 <div align="center">
 
-<img src="banner.gif" alt="Banner" width="468"/>
+<img src="banner.gif" alt="Anthony Baldoza banner" width="468"/>
 
-# ANTHONY BALDOZA
+# Anthony Baldoza
 
-**Full Stack Developer**
+**Aspiring Full Stack Developer**
 
-*Build. Ship. Improve.*
+3rd-year BS Information Technology student
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=githubpages&logoColor=white)](https://anthonybaldoza.github.io/portfolio-v2/)
-[![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-0a0a23?style=for-the-badge&logo=freecodecamp&logoColor=white)](https://www.freecodecamp.org/anthonybaldoza)
-[![Email](https://img.shields.io/badge/Email-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:baldozaanthony2@gmail.com)
+I build web applications from the database to the interface: REST APIs in Java (Spring Boot) and C# (ASP.NET Core), MySQL and PostgreSQL databases, and responsive front-ends in HTML, CSS, and JavaScript.
+
+[![Portfolio](https://img.shields.io/badge/-Portfolio-5b3fd1?style=flat&logo=githubpages&logoColor=white)](https://anthonybaldoza.github.io/portfolio-v2/)
+[![freeCodeCamp](https://img.shields.io/badge/-freeCodeCamp-5b3fd1?style=flat&logo=freecodecamp&logoColor=white)](https://www.freecodecamp.org/anthonybaldoza)
+[![Email](https://img.shields.io/badge/-Email-5b3fd1?style=flat&logo=gmail&logoColor=white)](mailto:baldozaanthony2@gmail.com)
 
 </div>
 
----
+## Currently
 
-## About Me
+- **Learning:** PHP and Laravel, Responsive Web Design (freeCodeCamp), and Introduction to IoT and Digital Transformation (Cisco Networking Academy, with DICT)
+- **Also built:** a Swiss-system chess tournament manager used by a local chess club, and an e-commerce platform I led
+- **Open to:** internships, entry-level Full Stack roles, and collaboration on REST APIs, database-driven systems, and IoT or community-focused projects
+- **Off the clock:** Secretary of the Calauan Chess Society, organizing chess events in Calauan, Laguna
 
-Hello! I'm Anthony, a 3rd-year BS Information Technology student and aspiring Full Stack Developer. I build complete web applications, from REST APIs with Java (Spring Boot) and C# (ASP.NET Core) to MySQL/PostgreSQL databases and responsive HTML, CSS, and JavaScript front-ends.
+## Tech stack
 
-- Built a Swiss-system chess tournament manager used by a local chess club
-- Led the development of an e-commerce platform
-- Currently learning PHP and Laravel, Responsive Web Design (freeCodeCamp), and Introduction to IoT and Digital Transformation (Cisco Networking Academy, with DICT)
-- Looking to collaborate on full-stack web applications, REST APIs, database-driven systems, and IoT or community-focused projects
-- Open to internships and entry-level Full Stack Developer opportunities
-- Outside of coding, I organize chess events in Calauan, Laguna
+| Area | Tools |
+| :-- | :-- |
+| Languages | ![Languages](https://skillicons.dev/icons?i=c,cs,java,php,python,js) |
+| Back end | ![Back end](https://skillicons.dev/icons?i=spring,dotnet,laravel) |
+| Front end | ![Front end](https://skillicons.dev/icons?i=html,css,bootstrap,tailwind) |
+| Databases | ![Databases](https://skillicons.dev/icons?i=mysql,postgres) |
+| Tools | ![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,linux,docker) |
 
----
+## Featured projects
 
-## Tech Stack
-
-**Languages**
-
-![C](https://skillicons.dev/icons?i=c,cs,java,js,php,python)
-
-**Frameworks and Libraries**
-
-![Frameworks](https://skillicons.dev/icons?i=spring,dotnet,laravel,bootstrap,tailwind)
-
-**Frontend**
-
-![Frontend](https://skillicons.dev/icons?i=html,css,js,bootstrap)
-
-**Databases**
-
-![Databases](https://skillicons.dev/icons?i=mysql,postgres)
-
-**Tools and Platforms**
-
-![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma,linux,docker)
-
----
-
-## Featured Projects
-
-| Project | Description | Tech |
+| Project | What it does | Built with |
 | :-- | :-- | :-- |
-| **[Pokédex: Generation I](https://pokedex.runasp.net/)** | Retro-styled Pokédex web app with full CRUD, type and legendary filters, base stats, evolution info, and a head-to-head Compare Mode. | C#, ASP.NET Core, HTML, CSS, JavaScript |
-| **Community Information System: Makati Home Ville** | Group BSIT capstone project: a web-based system for a residential community, featuring SMS emergency alert broadcasting and facility reservation with conflict detection. | PHP, Laravel, Blade, CSS, JavaScript |
+| **[Pokédex: Generation I](https://pokedex.runasp.net/)** | A Generation I Pokédex with full CRUD, type and legendary filters, base stats, evolution info, and a Compare Mode for two Pokémon. | C#, ASP.NET Core, HTML, CSS, JavaScript |
+| **Community Information System: Makati Home Ville** | A group capstone for a residential community, with SMS emergency alerts and facility reservations that detect scheduling conflicts. | PHP, Laravel, Blade, CSS, JavaScript |
 
-[View all repositories](https://github.com/AnthonyBaldoza?tab=repositories)
+More on [GitHub](https://github.com/AnthonyBaldoza?tab=repositories).
 
----
-
-## GitHub Stats
+## GitHub activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AnthonyBaldoza&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnthonyBaldoza&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AnthonyBaldoza&custom_title=Activity&hide_rank=true&hide=issues&show_icons=true&hide_border=true&bg_color=0d1117&title_color=b794ff&text_color=c9d1d9&icon_color=8b5cf6" alt="GitHub activity"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnthonyBaldoza&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=b794ff&text_color=c9d1d9" alt="Most used languages"/>
 </p>
 
----
-
-## Let's Connect
-
-I'm always open to learning, collaborating, and new opportunities.
-
-- Email: [baldozaanthony2@gmail.com](mailto:baldozaanthony2@gmail.com)
-- Portfolio: [anthonybaldoza.github.io/portfolio-v2](https://anthonybaldoza.github.io/portfolio-v2/)
-- freeCodeCamp: [freecodecamp.org/anthonybaldoza](https://www.freecodecamp.org/anthonybaldoza)
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1f6feb&height=100&section=footer" alt="footer" width="100%"/>
-
-</div>
+<p align="center">Have a project in mind? Email <a href="mailto:baldozaanthony2@gmail.com">baldozaanthony2@gmail.com</a>.</p>
