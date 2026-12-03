@@ -61,8 +61,8 @@ I build web applications from the database to the interface — REST APIs in Jav
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AnthonyBaldoza&custom_title=Activity&hide_rank=true&hide=issues&show_icons=true&hide_border=true&bg_color=0d1117&title_color=b794ff&text_color=c9d1d9&icon_color=8b5cf6" alt="GitHub activity"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnthonyBaldoza&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=b794ff&text_color=c9d1d9" alt="Most used languages"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=AnthonyBaldoza&custom_title=Activity&hide_rank=true&hide=issues&show_icons=true&hide_border=true&bg_color=0d1117&title_color=b794ff&text_color=c9d1d9&icon_color=8b5cf6" alt="GitHub activity"/>
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AnthonyBaldoza&layout=compact&langs_count=6&hide_border=true&bg_color=0d1117&title_color=b794ff&text_color=c9d1d9" alt="Most used languages"/>
 </p>
 
 <p align="center">
