@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.gif" alt="Anthony Baldoza banner" width="50%"/>
+<img src="zenos.png" alt="Anthony Baldoza banner" width="50%"/>
 
 # Anthony Baldoza
 
